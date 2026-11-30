@@ -15,7 +15,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **P1** | Pengenalan n8n & Workflow Automation Dasar | [P1_Bagas.json](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P1_Bagas.json) | [P1_Bagas.png](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P1_Bagas.png) | Selesai |
 | **P2** | Webhook Triggers & Data Transformation | [P2_Bagas.json](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P2_Bagas.json) | [P2_Bagas.png](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P2_Bagas.png) | Selesai |
-| **P3** | Advanced API Integration & Error Handling | - | - | Belum |
+| **P3** | Advanced API Integration & Error Handling | [P3_Bagas.json](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P3_Bagas.json) | [P3_Bagas.png](https://github.com/bagasjuliannn/GDGoC-n8n-StudyJam/blob/main/P3_Bagas.png) | Selesai |
 | **P4** | AI Agent & LLM Chain Automation di n8n | - | - | Belum |
 | **P5** | Capstone Final Project: Smart Autonomous AI | - | - | Belum |
 
